@@ -1,0 +1,16 @@
+{
+    "runtime": {
+        "version": "LuaJIT"
+    },
+    "workspace": {
+        "checkThirdParty": false
+    },
+    "diagnostics": {
+        "globals": [
+            "bmd",
+            "Resolve",
+            "fusion",
+            "app"
+        ]
+    }
+}
